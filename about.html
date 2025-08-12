@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About Abraham Adeniyi, backend web developer passionate about technology, problem-solving, and building scalable systems."
+    />
+    <title>About Abraham</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body class="mesmer-bg">
+    <div class="main-nav-bar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Projects</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="case-study-homework-hero.html">Case Study</a></li>
+      </ul>
+    </div>
+    <div class="mesmer-grid"></div>
+    <div class="mesmer-bg-shape shape1"></div>
+    <div class="mesmer-bg-shape shape2"></div>
+    <div class="mesmer-bg-shape shape3"></div>
+    <div class="mesmer-particles" id="mesmerParticles"></div>
+    <div class="mesmer-content">
+      <div class="mesmer-box">
+        <h1 class="mesmer-title">About Me</h1>
+        <section aria-labelledby="intro">
+          <h2 id="intro" class="visually-hidden">Introduction</h2>
+          <p>
+            I'm Abraham Adeniyi, a backend web developer driven by curiosity,
+            creativity, and a deep-rooted passion for solving real-world
+            problems with technology.
+          </p>
+        </section>
+        <section aria-labelledby="skills">
+          <h2 class="mesmer-tagline" id="skills">Skills</h2>
+          <ul class="skills-list" style="margin-bottom: 2rem">
+            <li>JavaScript (ES6+)</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MongoDB</li>
+            <li>MySQL</li>
+            <li>REST APIs</li>
+            <li>Git & GitHub</li>
+            <li>HTML5 & CSS3</li>
+            <li>MERN Stack</li>
+          </ul>
+        </section>
+        <section aria-labelledby="resume">
+          <h2 class="mesmer-tagline" id="resume">Resume</h2>
+         <a href="./others/Abraham Adeniyi - Resume2.pdf" class="mesmer-btn" target="_blank" rel="noopener"
+            >View My Resume (PDF)</a
+          >
+        </section>
+        <section aria-labelledby="lifestyle">
+          <h2 id="lifestyle" class="visually-hidden">Personal Interests</h2>
+          <p>
+            Outside of coding, I enjoy watching movies, hanging out with
+            friends, and diving into tech communities where I can learn from
+            others and share ideas. These experiences fuel my adaptability and
+            creativity, and they help me bring a well-rounded perspective to
+            every project I work on.
+          </p>
+        </section>
+        <section aria-labelledby="career">
+          <h2 id="career" class="visually-hidden">Career Motivation</h2>
+          <p>
+            Choosing backend development wasn’t just about the code, it was
+            about finding a career where my analytical mindset, desire to help
+            others, and love of technology could intersect. Whether I’m building
+            a task management app for students or architecting cloud-first
+            applications, I’m all about creating tools that simplify life and
+            scale with purpose.
+          </p>
+        </section>
+        <section aria-labelledby="gallery">
+          <h2 class="mesmer-tagline" id="gallery">Gallery</h2>
+          <div class="media" role="group" aria-label="Photo gallery of Abraham">
+            <img
+              src="images/image1.jpg"
+              alt="Abraham in front of a mirror"
+              style="
+                max-width: 180px;
+                border-radius: 10px;
+                margin: 0 0.5rem 1rem 0.5rem;
+              "
+            />
+            <img
+              src="images/image3.jpg"
+              alt="Abraham sitting in front of a mirror"
+              style="
+                max-width: 180px;
+                border-radius: 10px;
+                margin: 0 0.5rem 1rem 0.5rem;
+              "
+            />
+            <img
+              src="images/image2.jpg"
+              alt="A selfie of Abraham in a field"
+              style="
+                max-width: 180px;
+                border-radius: 10px;
+                margin: 0 0.5rem 1rem 0.5rem;
+              "
+            />
+          </div>
+        </section>
+        <div class="mesmer-social">
+          <a href="mailto:adeniyiabraham74@gmail.com" title="Email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+          <a
+            href="https://github.com/ABjnr"
+            target="_blank"
+            rel="noopener"
+            title="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://instagram.com/anuuoluwa"
+            target="_blank"
+            rel="noopener"
+            title="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/abraham-adeniyi-1b7b2b2a2/"
+            target="_blank"
+            rel="noopener"
+            title="LinkedIn"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <footer
+      role="contentinfo"
+      aria-label="Site footer"
+      style="
+        background: none;
+        color: #888;
+        box-shadow: none;
+        padding: 1.5rem 0 0.5rem 0;
+      "
+    >
+      <p style="text-align: center; font-size: 0.9em; color: #888">
+        &copy; 2025 Abraham Adeniyi. All rights reserved.
+      </p>
+    </footer>
+    <script>
+      // Simple CSS particle/starfield effect
+      const particleCount = 60;
+      const container = document.getElementById("mesmerParticles");
+      for (let i = 0; i < particleCount; i++) {
+        const p = document.createElement("div");
+        p.className = "mesmer-particle";
+        p.style.left = Math.random() * 100 + "vw";
+        p.style.top = Math.random() * 100 + "vh";
+        p.style.animationDuration = 8 + Math.random() * 8 + "s";
+        p.style.opacity = 0.5 + Math.random() * 0.5;
+        container.appendChild(p);
+      }
+    </script>
+  </body>
+</html>
